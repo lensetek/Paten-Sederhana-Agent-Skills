@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paten Sederhana Orchestrator"
+  short_description: "Draft and review Indonesian simple patent packages"
+  default_prompt: "Use $paten-sederhana-orchestrator to turn my project into a focused Indonesian simple patent draft."

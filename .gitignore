@@ -1,0 +1,13 @@
+.update_state.json
+*.backup-*
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+user_profile.json
+*.log
+*.tmp
+private/
+drafts/private/
+

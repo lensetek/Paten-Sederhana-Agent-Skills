@@ -1,0 +1,30 @@
+{
+  "name": "paten-sederhana-orchestrator",
+  "display_name": "Paten Sederhana Orchestrator",
+  "version": "0.1.0",
+  "language": "id",
+  "portable": true,
+  "purpose": "Coordinate drafting and review of Indonesian paten sederhana materials from project, research, software, AI/data, hardware, business process, or rejection documents.",
+  "entrypoints": {
+    "codex": "SKILL.md",
+    "generic_agents": "AGENTS.md",
+    "claude": "CLAUDE.md"
+  },
+  "references": {
+    "workflow": "references/workflow-agents.md",
+    "conversion": "references/conversion-agents.md",
+    "drafting_compliance": "references/drafting-compliance-agents.md",
+    "updates": "references/update-policy.md"
+  },
+  "scripts": {
+    "check_update": "scripts/check_update.py",
+    "install_update": "scripts/install_update.py"
+  },
+  "guardrails": [
+    "Do not give final legal advice.",
+    "Do not guarantee patent acceptance.",
+    "Narrow to one technical invention before drafting claims.",
+    "Ask for explicit approval before installing updates.",
+    "Do not expose credentials, API keys, tokens, .env values, private drafts, or secret invention material."
+  ]
+}
