@@ -13,6 +13,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 
+DEFAULT_REPO_URL = "https://github.com/lensetek/Paten-Sederhana-Agent-Skills.git"
 SKIP_NAMES = {".git", ".env", "user_profile.json", ".update_state.json"}
 
 
@@ -43,7 +44,7 @@ def git_head(repo_dir: Path) -> str:
 def main() -> int:
     skill_dir = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser()
-    parser.add_argument("--repo-url", default=os.environ.get("PATEN_SKILL_REPO_URL"))
+    parser.add_argument("--repo-url", default=os.environ.get("PATEN_SKILL_REPO_URL", DEFAULT_REPO_URL))
     parser.add_argument("--ref", default="HEAD")
     parser.add_argument("--skill-subdir", default="paten-sederhana-orchestrator")
     parser.add_argument("--confirm-install", action="store_true")

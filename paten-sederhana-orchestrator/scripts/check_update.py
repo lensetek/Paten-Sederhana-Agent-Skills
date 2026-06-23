@@ -11,6 +11,9 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 
+DEFAULT_REPO_URL = "https://github.com/lensetek/Paten-Sederhana-Agent-Skills.git"
+
+
 def utc_now() -> datetime:
     return datetime.now(timezone.utc)
 
@@ -51,7 +54,7 @@ def remote_head(repo_url: str, ref: str) -> str:
 def main() -> int:
     skill_dir = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser()
-    parser.add_argument("--repo-url", default=os.environ.get("PATEN_SKILL_REPO_URL"))
+    parser.add_argument("--repo-url", default=os.environ.get("PATEN_SKILL_REPO_URL", DEFAULT_REPO_URL))
     parser.add_argument("--ref", default="HEAD")
     parser.add_argument("--state-file", default=str(skill_dir / ".update_state.json"))
     parser.add_argument("--min-interval-hours", type=float, default=24)

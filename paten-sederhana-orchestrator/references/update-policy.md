@@ -8,12 +8,18 @@ The orchestrator should be able to check the GitHub repository for updates at mo
 
 ## Configuration
 
-The update scripts accept a repository URL through either:
+The default repository URL is:
+
+```text
+https://github.com/lensetek/Paten-Sederhana-Agent-Skills.git
+```
+
+The update scripts also accept an override through either:
 
 1. `--repo-url https://github.com/<owner>/<repo>.git`
 2. Environment variable `PATEN_SKILL_REPO_URL`
 
-After the skill is pushed to GitHub, set the repository URL in the user's workflow, shell profile, or call the scripts with `--repo-url`.
+Use an override only when working from a fork or private mirror.
 
 Default assumptions:
 

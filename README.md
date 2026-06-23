@@ -46,7 +46,13 @@ The skill includes optional GitHub update helpers:
 - `scripts/check_update.py`: checks whether an update is due, defaulting to once every 24 hours.
 - `scripts/install_update.py`: installs an update only after explicit user approval.
 
-Set `PATEN_SKILL_REPO_URL` or pass `--repo-url` after this repository is published.
+The default update URL is this repository:
+
+```text
+https://github.com/lensetek/Paten-Sederhana-Agent-Skills.git
+```
+
+Set `PATEN_SKILL_REPO_URL` or pass `--repo-url` only when using a fork or mirror.
 
 ## Folder
 
@@ -55,4 +61,3 @@ The actual skill package lives in:
 ```text
 paten-sederhana-orchestrator/
 ```
-
